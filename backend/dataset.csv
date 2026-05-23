@@ -1,0 +1,31 @@
+subject,description,category,priority
+App keeps crashing on login,Every time I try to open the app and log in it crashes immediately. I have tried reinstalling but the issue persists.,Technical Support,High
+Error 500 on checkout page,I get an internal server error every time I try to complete a purchase. This has been happening for 2 days.,Technical Support,High
+Website not loading on Chrome,The website times out on Chrome but works fine on Firefox. I have cleared my cache and cookies already.,Technical Support,Medium
+Password reset link not working,I clicked the password reset link in my email but it says the link has expired even though I just requested it.,Technical Support,High
+Mobile app freezes on dashboard,After logging in the mobile app freezes on the dashboard screen and I have to force close it every time.,Technical Support,Medium
+Charged twice for my subscription,I noticed two charges of $49.99 on my credit card statement this month. I only have one account.,Billing & Payments,High
+Refund not received after 2 weeks,I returned my order 2 weeks ago and was told I would get a refund within 5 days. Still nothing.,Billing & Payments,High
+Invoice shows wrong amount,My invoice for this month shows $199 but my plan is $99 per month. Please correct this.,Billing & Payments,Medium
+Cannot update my payment method,I am trying to update my credit card details but the save button does nothing when I click it.,Billing & Payments,Medium
+Subscription cancelled but still charged,I cancelled my subscription on March 1st but was still charged on March 15th.,Billing & Payments,High
+Cannot connect to VPN from home,Since yesterday I am unable to connect to the company VPN from my home laptop. Authentication timeout.,IT Support,Medium
+Laptop running very slowly,My work laptop has been extremely slow for the past week. It takes 10 minutes just to boot up.,IT Support,Medium
+Printer not recognized on network,The office printer is not showing up on my computer. Other colleagues can print but I cannot.,IT Support,Low
+Need software installed on my machine,I need Adobe Acrobat Pro installed on my work computer for a project starting next week.,IT Support,Low
+Email not syncing on phone,My work emails stopped syncing on my iPhone 3 days ago. I have tried removing and re-adding the account.,IT Support,Medium
+Need to update my email address,I recently changed my name and need to update the email address associated with my account.,Account Management,Low
+How do I add a team member,I want to invite a colleague to join my workspace but cannot find the option in settings.,Account Management,Low
+Cannot delete my account,I have been trying to delete my account for a week but the delete button in settings does not work.,Account Management,Medium
+Need to upgrade my plan,I am currently on the Basic plan and want to upgrade to Pro. Can you help me with this process.,Account Management,Low
+Two factor authentication locked me out,I lost my phone and can no longer receive my 2FA codes. I am completely locked out of my account.,Account Management,High
+My order has not arrived after 2 weeks,I placed order 88421 two weeks ago and it still has not arrived. Tracking shows stuck in transit.,Shipping & Delivery,High
+Received wrong item in my package,I ordered a blue jacket in size L but received a red one in size S. Please send the correct item.,Shipping & Delivery,Medium
+Package marked delivered but not received,The tracking says my package was delivered yesterday but it is not here. I checked with neighbors.,Shipping & Delivery,High
+Can I change my delivery address,I placed an order 10 minutes ago and realized I entered the wrong delivery address. Can it be changed.,Shipping & Delivery,Medium
+Damaged item received,My order arrived today but the product inside was completely damaged. The box was also crushed.,Shipping & Delivery,High
+How do I export my data as CSV,I would like to export all my transaction history as a CSV file. I cannot find this option anywhere.,General Inquiry,Low
+What are your business hours,I need to speak with someone from your team. What are your customer support operating hours.,General Inquiry,Low
+Do you offer a student discount,I am a university student and wondering if you offer any discounts for students or educators.,General Inquiry,Low
+How do I change the language settings,I want to change the app language to Spanish but cannot find the language option in settings.,General Inquiry,Low
+Is there an API available for developers,I am a developer and want to integrate your service into my app. Do you have a public API.,General Inquiry,Low
