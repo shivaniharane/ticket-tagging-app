@@ -16,3 +16,5 @@ frontend/dist/
 .DS_Store
 Thumbs.db
 backend/saved_model/
+
+backend/saved_model/
