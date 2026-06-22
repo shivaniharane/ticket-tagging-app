@@ -159,6 +159,12 @@ The script will:
 
 Note: Training on CPU takes 30-60 minutes. Use a GPU for faster results.
 
+## Author
+
+Built by **Shivani Harane**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shivaniharane-blue?logo=linkedin)](https://linkedin.com/in/shivaniharne)
+[![GitHub](https://img.shields.io/badge/GitHub-shivaniharane-black?logo=github)](https://github.com/shivaniharane)
 ## Important notes
 
 - The `saved_model/` folder is not included in the repository (too large for GitHub)
